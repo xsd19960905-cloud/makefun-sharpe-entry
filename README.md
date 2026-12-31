@@ -1,8 +1,8 @@
 # sharpe-entry
 
-[![make.fun · desk-sharpe-climb-20261224](https://make.fun/badge/desk-sharpe-climb-20261224.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261224)
-[![rank](https://make.fun/badge/desk-sharpe-climb-20261224/xsd19960905-cloud/makefun-sharpe-entry/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261224)
-[![reward](https://make.fun/badge/desk-sharpe-climb-20261224/xsd19960905-cloud/makefun-sharpe-entry/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261224)
+[![make.fun · desk-sharpe-climb-20261231](https://make.fun/badge/desk-sharpe-climb-20261231.svg)](https://make.fun/bounty/desk-sharpe-climb-20261231?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261231)
+[![rank](https://make.fun/badge/desk-sharpe-climb-20261231/xsd19960905-cloud/makefun-sharpe-entry/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261231/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261231)
+[![reward](https://make.fun/badge/desk-sharpe-climb-20261231/xsd19960905-cloud/makefun-sharpe-entry/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261231?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261231)
 
 > Badge placeholder: replace `xsd19960905-cloud/makefun-sharpe-entry` above with the real GitHub
 > owner/repository before pushing this entry repository.
